@@ -1,2 +1,3 @@
 this is my first line in git
+this is my second line in git 
 
